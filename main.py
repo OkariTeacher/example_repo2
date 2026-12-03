@@ -1,6 +1,6 @@
 meme_dict = {
             "CRINGE": "Algo vergonhoso ou constrangedor",
-            "STALKEAR": "Investigar a vida de alguém online",
+            "STALKEAR": "PERSEGUINDO ALGUEM",
             "VDD": "Abreviação de verdade"
             }
 
